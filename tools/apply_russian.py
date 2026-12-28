@@ -106,4 +106,13 @@ export function duration (n: number, unit: 'minute' | 'second'): string {
 }
 """)
 
+sub('src/lib/storage.ts', [("language: 'auto',", "language: 'ru',"), ("parsed.language : 'auto'", "parsed.language : 'ru'")])
+sub('index.html', [('<html lang="en">', '<html lang="ru">'), ('<title>Launcher</title>', '<title>Lumen</title>'),
+    ("Lumen can\\'t run on this TV", 'Lumen не поддерживает этот телевизор'),
+    ("This TV\\'s web browser is too old for Lumen.<br>It needs a newer webOS (tested on webOS 22 and 25).<br><br>Press the Home button to leave.", 'Браузер телевизора слишком старый для Lumen.<br>Нужен webOS 6 или новее (Chromium 79+).<br><br>Нажмите Home, чтобы выйти.')])
+
+manifest_path = APP / 'public/appinfo.json'
+manifest = json.loads(manifest_path.read_text())
+manifest.update(version='1.1.7', vendor='oviron', appDescription='Главный экран для LG webOS с полным русским переводом.')
+manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
 print(f'Russian applied: {len(translations)} entries')
