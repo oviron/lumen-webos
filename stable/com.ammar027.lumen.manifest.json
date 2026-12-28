@@ -1,15 +1,15 @@
 {
   "id": "com.ammar027.lumen",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "type": "web",
   "title": "Lumen",
   "appDescription": "\u0413\u043b\u0430\u0432\u043d\u044b\u0439 \u044d\u043a\u0440\u0430\u043d \u0434\u043b\u044f LG webOS \u0441 \u043f\u043e\u043b\u043d\u044b\u043c \u0440\u0443\u0441\u0441\u043a\u0438\u043c \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u043e\u043c.",
   "iconUri": "https://raw.githubusercontent.com/oviron/lumen-webos/hbc-repo/stable/icon.png",
   "sourceUrl": "https://github.com/oviron/lumen-webos",
   "rootRequired": true,
-  "ipkUrl": "https://github.com/oviron/lumen-webos/releases/download/v1.1.6-ru.1/com.ammar027.lumen_1.1.6_all.ipk",
+  "ipkUrl": "https://github.com/oviron/lumen-webos/releases/download/v1.1.7-ru.1/com.ammar027.lumen_1.1.7_all.ipk",
   "ipkHash": {
-    "sha256": "0253fb93ac14ae364d8afb0ba0cebe3fa20b3b8be3c3b4f0e44f717daaae0f60"
+    "sha256": "da61a610969801a8bfd514b3220fa5c79b424055bd59da01424ae20f227aadd7"
   },
-  "ipkSize": 3275360
+  "ipkSize": 3276518
 }
