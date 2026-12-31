@@ -1,8 +1,37 @@
+<div align="center">
+
+<a href="https://github.com/oviron/lumen-webos"><img src="https://raw.githubusercontent.com/oviron/oviron/main/brand/banner-lumen-webos.jpg" alt="Lumen: спокойный главный экран для телевизоров LG с root" width="100%"></a>
+
+**Русский** · [English](README.en.md)
+
+<p>
+  <a href="https://github.com/oviron/lumen-webos/releases/latest"><img src="https://img.shields.io/github/v/release/oviron/lumen-webos?style=flat-square&color=FFB45A" alt="Release"></a>
+  <a href="https://github.com/oviron/lumen-webos/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/oviron/lumen-webos/release.yml?branch=main&style=flat-square&label=build" alt="Build"></a>
+  <img src="https://img.shields.io/badge/webOS_6%2B-root-162B3D?style=flat-square" alt="webOS 6 or newer, root required">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2B6CB0?style=flat-square" alt="License: MIT"></a>
+</p>
+
+</div>
+
 # Lumen: русский интерфейс
 
 Форк [ammar027/lumen-webos](https://github.com/ammar027/lumen-webos) с полным русским
 переводом. Lumen заменяет главный экран LG webOS: приложения, входы, часы, обои,
 пункт управления и заставки. Нужны webOS 6+ (Chromium 79+), root и Homebrew Channel.
+
+**Статус:** поддерживаемый форк. Русский перевод уже принят в исходный Lumen; здесь -
+сборка, где русский включён сразу, с прокруткой длинных подписей и ускоренной навигацией
+пульта, которые туда [предложены](https://github.com/ammar027/lumen-webos/pulls?q=is%3Apr+author%3Aoviron).
+Что менялось, записано в [CHANGELOG.md](CHANGELOG.md).
+
+![Главный экран: дата и погода слева вверху, панель приложений внизу](docs/screenshots/home.jpg)
+
+| Пункт управления | Настройки |
+|---|---|
+| ![Пункт управления: звук, картинка, тема, таймер сна, подсветка](docs/screenshots/control-center.jpg) | ![Настройки по разделам](docs/screenshots/settings.jpg) |
+
+Снимки взяты из исходного Lumen, поэтому подписи на них английские. Логотипов сторонних
+приложений в публичной сборке нет: приложения без значка получают простую плитку.
 
 Переведены меню, все описания настроек, первоначальная настройка, подсказки пульта,
 сообщения об ошибках, режим ожидания, погода, страны и города, названия и подписи
@@ -12,7 +41,7 @@
 
 Русский выбран по умолчанию при новой установке. После обновления существующего
 Lumen выберите **Настройки > Язык и формат времени > Язык > Русский**. Другие языки
-доступны. ID приложения сохранён: `com.ammar027.lumen`, версия пакета `1.1.7`.
+доступны. ID приложения тот же, что у исходного Lumen: `com.ammar027.lumen`.
 
 Длинные подписи прокручиваются после паузы только у выделенного элемента: в пункте
 управления, настройках и названиях приложений. При уходе с элемента текст возвращается
@@ -25,7 +54,7 @@ Lumen выберите **Настройки > Язык и формат врем�
 или webOS CLI:
 
 ```sh
-ares-install --device lgtv com.ammar027.lumen_1.1.7_all.ipk
+ares-install --device lgtv com.ammar027.lumen_*_all.ipk
 ```
 
 Репозиторий Homebrew Channel:
@@ -34,10 +63,22 @@ ares-install --device lgtv com.ammar027.lumen_1.1.7_all.ipk
 https://raw.githubusercontent.com/oviron/lumen-webos/hbc-repo/stable/apps.json
 ```
 
+## Обновление и удаление
+
+Новую версию ставьте поверх старой: из Homebrew Channel или через `.ipk`, как при установке.
 Обновление пакета сохраняет настройки и приложения. Не устанавливайте Developer
 Mode на телевизор с root. Установка Lumen сама по себе не переназначает Home:
 [выбор главного экрана](docs/native-home.md) и
 [существующий способ перенаправления](docs/tv-experience.md).
+
+Если вы назначили Lumen главным экраном, перед удалением верните LG Home
+по [той же инструкции](docs/native-home.md). Если ставили перенаправление кнопки Home,
+удалите `/var/lib/webosbrew/init.d/60-homehook` и остановите `watch.sh`. Затем удалите
+приложение на телевизоре или командой:
+
+```sh
+ares-install --device lgtv --remove com.ammar027.lumen
+```
 
 ## Сборка и перевод
 
