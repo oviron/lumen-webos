@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/oviron/lumen-webos/releases/latest"><img src="https://img.shields.io/github/v/release/oviron/lumen-webos?style=flat-square&color=FFB45A" alt="Release"></a>
-  <a href="https://github.com/oviron/lumen-webos/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/oviron/lumen-webos/release.yml?branch=main&style=flat-square&label=build" alt="Build"></a>
+  <a href="https://github.com/oviron/lumen-webos/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/oviron/lumen-webos/release.yml?style=flat-square&label=build" alt="Build"></a>
   <img src="https://img.shields.io/badge/webOS_6%2B-root-162B3D?style=flat-square" alt="webOS 6 or newer, root required">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2B6CB0?style=flat-square" alt="License: MIT"></a>
 </p>
