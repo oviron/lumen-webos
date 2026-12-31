@@ -5,10 +5,10 @@
 **Русский** · [English](README.en.md)
 
 <p>
-  <a href="https://github.com/oviron/lumen-webos/releases/latest"><img src="https://img.shields.io/github/v/release/oviron/lumen-webos?style=flat-square&color=FFB45A" alt="Release"></a>
-  <a href="https://github.com/oviron/lumen-webos/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/oviron/lumen-webos/release.yml?style=flat-square&label=build" alt="Build"></a>
-  <img src="https://img.shields.io/badge/webOS_6%2B-root-162B3D?style=flat-square" alt="webOS 6 or newer, root required">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2B6CB0?style=flat-square" alt="License: MIT"></a>
+  <a href="https://github.com/oviron/lumen-webos/releases/latest"><img src="https://img.shields.io/github/v/release/oviron/lumen-webos?style=flat-square&color=FFB45A" alt="Последний релиз"></a>
+  <a href="https://github.com/oviron/lumen-webos/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/oviron/lumen-webos/release.yml?style=flat-square&label=build" alt="Состояние сборки"></a>
+  <img src="https://img.shields.io/badge/webOS_6%2B-root-162B3D?style=flat-square" alt="webOS 6 и новее, нужен root">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2B6CB0?style=flat-square" alt="Лицензия MIT"></a>
 </p>
 
 </div>
@@ -16,7 +16,7 @@
 # Lumen: русский интерфейс
 
 Форк [ammar027/lumen-webos](https://github.com/ammar027/lumen-webos) с полным русским
-переводом. Lumen заменяет главный экран LG webOS: приложения, входы, часы, обои,
+переводом. Lumen заменяет главный экран LG webOS: приложения, источники сигнала, часы, обои,
 пункт управления и заставки. Нужны webOS 6+ (Chromium 79+), root и Homebrew Channel.
 
 **Статус:** поддерживаемый форк. Русский перевод уже принят в исходный Lumen; здесь -
@@ -45,7 +45,7 @@ Lumen выберите **Настройки > Язык и формат врем�
 
 Длинные подписи прокручиваются после паузы только у выделенного элемента: в пункте
 управления, настройках и названиях приложений. При уходе с элемента текст возвращается
-в начало. Настройка уменьшения движения отключает прокрутку.
+в начало. Настройка «Уменьшить анимацию» отключает прокрутку.
 
 ## Установка
 
@@ -63,13 +63,17 @@ ares-install --device lgtv com.ammar027.lumen_*_all.ipk
 https://raw.githubusercontent.com/oviron/lumen-webos/hbc-repo/stable/apps.json
 ```
 
+Не устанавливайте Developer Mode на телевизор с root: так можно потерять Homebrew Channel
+и сам root.
+
+Сама установка не меняет действие кнопки Home. Чтобы она открывала Lumen,
+[назначьте его главным экраном](docs/native-home.md) или настройте
+[перенаправление кнопки](docs/tv-experience.md).
+
 ## Обновление и удаление
 
 Новую версию ставьте поверх старой: из Homebrew Channel или через `.ipk`, как при установке.
-Обновление пакета сохраняет настройки и приложения. Не устанавливайте Developer
-Mode на телевизор с root. Установка Lumen сама по себе не переназначает Home:
-[выбор главного экрана](docs/native-home.md) и
-[существующий способ перенаправления](docs/tv-experience.md).
+Обновление пакета сохраняет настройки и приложения.
 
 Если вы назначили Lumen главным экраном, перед удалением верните LG Home
 по [той же инструкции](docs/native-home.md). Если ставили перенаправление кнопки Home,
@@ -105,8 +109,8 @@ python3 tools/build_release.py
 node tools/check_russian.mjs
 ```
 
-Готовый пакет и SHA-256 находятся в `release/`. Публичная сборка содержит картины
-в общественном достоянии и не содержит частных шрифтов и сторонних логотипов.
+Готовый пакет и SHA-256 находятся в `release/`. В публичную сборку входят картины
+из общественного достояния; шрифта Apple и логотипов сторонних приложений в ней нет.
 Релизный workflow собирает пакет и публикует его в репозитории Homebrew Channel.
 
 ## Авторы и лицензия
