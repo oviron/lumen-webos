@@ -82,7 +82,7 @@ ares-install --device lgtv --remove com.ammar027.lumen
 
 ## Сборка и перевод
 
-Нужны Node 22.13+, Python 3.9+, git. Скрипты исходного Lumen используют путь
+Нужны Node 22.13+ с npm, Python 3.9+, git, rsync и curl. Скрипты исходного Lumen используют путь
 `~/Developer/webos-launcher-tvos`: клонируйте туда или создайте симлинк на checkout.
 
 ```sh

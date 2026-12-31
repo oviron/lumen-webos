@@ -53,7 +53,7 @@ ares-install --device lgtv --remove com.ammar027.lumen
 
 ## Build
 
-The steps are in the [Russian README](README.md#сборка-и-перевод) and in [REBUILD.md](REBUILD.md).
+You need Node 22.13+ with npm, Python 3.9+, git, rsync and curl. The steps are in the [Russian README](README.md#сборка-и-перевод) and in [REBUILD.md](REBUILD.md).
 
 ## License and credits
 
